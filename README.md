@@ -1,32 +1,11 @@
-Delta Flow
+<div align="center">🚀 Delta Flow
 
-Desenvolvimento de Sites, Sistemas, Aplicativos e Automações
+Tecnologia que transforma ideias em resultados
 
-Transformamos ideias em soluções digitais modernas e eficientes.
-
-🛠️ Tecnologias
-
-- Python
-- Flask
-- PySide6
-- JavaScript
-- HTML/CSS
-- MySQL
-- Git & GitHub
-
-📂 Projetos
-
-- 🎟️ MT CAP
-- 🖥️ MT CAP Scanner
-- 🌐 Sites Institucionais
-- 🤖 Sistemas e Automações
-
-📞 Contato
+💻 Sites • Sistemas • Aplicativos • Automações
 
 📧 contatodeltaflow@gmail.com
 
-📍 Mato Grosso - Brasil
+📍 Cuiabá - MT | Brasil
 
----
-
-Delta Flow © 2026
+</div>
